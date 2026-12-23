@@ -1,2 +1,3 @@
 Day shift 09 to 19
 seconf line
+Break time 30minutes
