@@ -16,3 +16,10 @@ echo "Warnings: $warnings"
 echo "Info: $info"
 echo "----- Error details -----"
 grep "ERROR" $file
+
+echo "---status---" 
+if [ $errors -gt 0 ]; then
+	echo "ALERT: $errors errors found. Please check!" 
+else
+	echo "All good. No errors  found."
+fi

@@ -13,3 +13,4 @@ Hi, I'm Hema. I'm learning DevOps step by step.
 - Bash scripting
 - AWS Cloud
 - Docker
+- Day 9: if/else decisions in Bash (alerts for errors and warnings)
