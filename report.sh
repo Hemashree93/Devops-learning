@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Log report script
-file="clean.log"
+file="app.log"
 
 echo "===== Log Report =====" echo "File checked: $file"
 
